@@ -14,18 +14,6 @@ window.DM_NOTES={
   "vs": "Trang chủ là trang mạnh nhất của website. Link từ đây giúp Google tìm thấy và đánh giá cao hơn các bài về nội soi.",
   "img": "home-1"
  },
- "dd-x": {
-  "n": "+",
-  "k": "Đề xuất thêm",
-  "t": "Dòng bác sĩ phụ trách chuyên môn",
-  "ht": "Trang dịch vụ chưa ghi bác sĩ chịu trách nhiệm nội dung và ngày duyệt.",
-  "yc": [
-   "Thêm 1 dòng ở phần giới thiệu: tên bác sĩ có link hồ sơ, ngày duyệt.",
-   "Phòng khám chọn bác sĩ phụ trách."
-  ],
-  "vs": "Người đọc và Google kiểm chứng được ai đã duyệt nội dung. Đây là một trong những tín hiệu tin cậy quan trọng của bài viết y tế.",
-  "img": null
- },
  "dd-2": {
   "n": "2",
   "k": "MỚI",
@@ -295,18 +283,6 @@ window.DM_NOTES={
   ],
   "vs": "Người đọc có nơi báo sai sót, đúng như chính sách đã công bố.",
   "img": "bv-9"
- },
- "dt-x": {
-  "n": "+",
-  "k": "Đề xuất thêm",
-  "t": "Dòng bác sĩ phụ trách chuyên môn",
-  "ht": "Trang dịch vụ chưa ghi bác sĩ chịu trách nhiệm nội dung và ngày duyệt.",
-  "yc": [
-   "Thêm 1 dòng ở phần giới thiệu: tên bác sĩ có link hồ sơ, ngày duyệt.",
-   "Phòng khám chọn bác sĩ phụ trách."
-  ],
-  "vs": "Người đọc và Google kiểm chứng được ai đã duyệt nội dung. Đây là một trong những tín hiệu tin cậy quan trọng của bài viết y tế.",
-  "img": null
  },
  "dt-2": {
   "n": "2",
