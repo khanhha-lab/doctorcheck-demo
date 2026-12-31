@@ -114,6 +114,17 @@ window.DM_NOTES={
   "vs": "Hồ sơ có bằng chứng và liên kết rõ giúp Google nhận diện đúng bác sĩ, từ đó tăng độ tin cậy cho các bài bác sĩ đã duyệt.",
   "img": "bs-7b"
  },
+ "bs-x": {
+  "n": "+",
+  "k": "Đề xuất thêm",
+  "t": "Tin tức mới nhất",
+  "ht": "Hồ sơ bác sĩ chưa có lối sang tin tức của phòng khám.",
+  "yc": [
+   "Lấy 5 tin mới nhất, 1 tin lớn và 4 tin nhỏ, cùng bố cục với khối bài viết bác sĩ duyệt."
+  ],
+  "vs": "Thêm liên kết nội bộ từ trang bác sĩ sang tin tức.",
+  "img": null
+ },
  "bg-4a": {
   "n": "4",
   "k": "MỚI",

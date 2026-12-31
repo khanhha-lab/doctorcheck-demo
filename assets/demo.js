@@ -20,6 +20,8 @@ const showNote=k=>{const n=(window.DM_NOTES||{})[k];if(!n)return;
 $$('[data-seo]').forEach(x=>{const b=$('.dm-seo__m button',x);const set=o=>{x.classList.toggle('is-clamp',!o);b.setAttribute('aria-expanded',o);b.textContent=o?'Thu gọn':'Xem thêm'};b.hidden=false;set(false);
   b.onclick=()=>{const o=x.classList.contains('is-clamp');set(o);if(!o)x.closest('section').scrollIntoView({block:'start'})};
   $('.dm-seo__b',x).addEventListener('focusin',()=>{if(x.classList.contains('is-clamp')){$('.dm-seo__b',x).scrollTop=0;set(true)}})});
+/* hồ sơ bác sĩ trên điện thoại: thu gọn các mục sau, chữ vẫn có sẵn trong HTML */
+if(innerWidth<768)$$('.dm-acc[data-m]').forEach(d=>d.open=false);
 /* ghim */
 const pb=$('[data-dm=pins]'),setPin=on=>{B.classList.toggle('dm-nopin',!on);pb.textContent=on?'Ẩn ghim':'Hiện ghim';$$('main a[href$=".html"],header a[href$=".html"],.dm-bar a[href$=".html"]').forEach(a=>{const h=a.getAttribute('href').replace('?pins=0','');if(!/^http/.test(h))a.setAttribute('href',on?h:h.replace('.html','.html?pins=0'))})};
 setPin(new URLSearchParams(location.search).get('pins')!=='0');
